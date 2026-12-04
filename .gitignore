@@ -1,0 +1,23 @@
+# SQLite database
+*.db
+
+# Generated datasets
+users.csv
+transactions.csv
+experiment.csv
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Operating system files
+.DS_Store
+Thumbs.db
